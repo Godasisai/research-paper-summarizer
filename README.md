@@ -34,6 +34,7 @@ An interactive and intelligent tool built with **LangChain**, **Streamlit**, **G
 ├── prompt_ui_chatgroq.py      # Streamlit app using Groq LLM
 ├── prompt_ui_openai.py        # Streamlit app using OpenAI LLM
 ├── template.json              # Serialized LangChain Prompt Template
+├── requirements.txt           # Python project dependencies
 └── README.md                  # Project documentation
 ```
 
